@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1208317935",
+    "project_id": "cet132quiz",
+    "storage_bucket": "cet132quiz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1208317935:android:9ad91a9083bb79d857e81a",
+        "android_client_info": {
+          "package_name": "com.example.cet132quiz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBPMbMtGuDNA_KcKsKA0P3uly7fx-Q64Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
